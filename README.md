@@ -35,23 +35,6 @@ This repository's content distinguishes between:
 
 Photographs, other visual materials, and participant information are available
 at our Wordpress website.
-
-## Project structure
-
-```text
-README.md
-LICENSE.md
-CONTRIBUTING.md
-docs/
-  editorial-guidelines.md
-  archival-guidelines.md
-  maintenance.md
-src/
-  index.html
-  styles/
-  scripts/
-assets/
-  images/
   audio/
   documents/
 .github/
